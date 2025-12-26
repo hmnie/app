@@ -1,0 +1,124 @@
+{
+  "project_name": "Simsim Delivery (سمسم للتوصيل)",
+  "design_philosophy": {
+    "name": "Oasis Tech",
+    "description": "A fusion of modern logistics efficiency with the warmth of local commerce. High contrast, data-dense, yet approachable.",
+    "core_values": ["Clarity (RTL First)", "Warmth (Sesame/Sand tones)", "Speed (Teal/Turquoise)"],
+    "theme_strategy": "Smart Light Mode (Default) with High Contrast Data"
+  },
+  "typography": {
+    "font_family_arabic": "Tajawal, sans-serif",
+    "font_family_data": "JetBrains Mono, monospace",
+    "import_url": "https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap",
+    "usage": {
+      "headings": "font-tajawal font-bold tracking-tight",
+      "body": "font-tajawal font-medium",
+      "data_tables": "font-mono text-sm"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#0D9488",
+        "foreground": "#FFFFFF",
+        "hover": "#0F766E",
+        "description": "Teal-600 (Simsim Teal) - Used for primary actions, active states, and brand identity."
+      },
+      "secondary": {
+        "DEFAULT": "#F5F5F4",
+        "foreground": "#1C1917",
+        "description": "Stone-100 (Sesame Milk) - Used for page backgrounds to reduce eye strain."
+      },
+      "accent": {
+        "DEFAULT": "#F97316",
+        "foreground": "#FFFFFF",
+        "description": "Orange-500 - Used for alerts, debts, and 'Urgent' tags."
+      },
+      "neutral": {
+        "surface": "#FFFFFF",
+        "border": "#E7E5E4",
+        "text_primary": "#0C0A09",
+        "text_secondary": "#57534E"
+      }
+    },
+    "gradients": {
+      "sidebar": "linear-gradient(180deg, #0D9488 0%, #0F766E 100%)",
+      "card_hover": "linear-gradient(45deg, rgba(13, 148, 136, 0.05) 0%, rgba(249, 115, 22, 0.05) 100%)"
+    }
+  },
+  "layout": {
+    "direction": "rtl",
+    "grid_system": "Bento Grid (Mode B - Control Room)",
+    "spacing": {
+      "container_padding": "p-6 md:p-8 lg:p-10",
+      "gap": "gap-4 md:gap-6",
+      "card_padding": "p-5"
+    },
+    "sidebar": {
+      "width": "w-64",
+      "position": "right",
+      "style": "Glassmorphism with noise texture"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-md hover:shadow-lg transition-all duration-300 rounded-lg px-6 py-2 font-bold",
+      "secondary": "bg-white border-2 border-stone-200 text-stone-700 hover:border-primary hover:text-primary transition-all duration-200 rounded-lg px-6 py-2 font-medium",
+      "ghost": "hover:bg-stone-100 text-stone-600 hover:text-stone-900 rounded-md px-4 py-2"
+    },
+    "cards": {
+      "base": "bg-white rounded-xl border border-stone-200 shadow-sm hover:shadow-md transition-shadow duration-300",
+      "metric": "relative overflow-hidden bg-white rounded-xl border border-stone-100 shadow-[0_2px_10px_-3px_rgba(0,0,0,0.1)] p-6"
+    },
+    "inputs": {
+      "base": "bg-stone-50 border-stone-200 focus:border-primary focus:ring-2 focus:ring-primary/20 rounded-lg h-10 px-4 text-right"
+    },
+    "status_badges": {
+      "success": "bg-emerald-100 text-emerald-700 border border-emerald-200 px-2.5 py-0.5 rounded-full text-xs font-bold",
+      "warning": "bg-amber-100 text-amber-700 border border-amber-200 px-2.5 py-0.5 rounded-full text-xs font-bold",
+      "error": "bg-rose-100 text-rose-700 border border-rose-200 px-2.5 py-0.5 rounded-full text-xs font-bold",
+      "neutral": "bg-stone-100 text-stone-600 border border-stone-200 px-2.5 py-0.5 rounded-full text-xs font-bold"
+    }
+  },
+  "assets": {
+    "images": {
+      "login_hero": {
+        "url": "https://images.unsplash.com/photo-1759310347467-578dfd846229?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwxfHxsb2dpc3RpY3MlMjB3YXJlaG91c2UlMjBhYnN0cmFjdCUyMG1pbmltYWx8ZW58MHx8fHwxNzY2NzkwNDAwfDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Abstract Logistics Warehouse",
+        "usage": "Login page background or hero section"
+      },
+      "driver_placeholder": {
+        "url": "https://images.unsplash.com/photo-1659353741155-e988422cf9ed?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwyfHxkZWxpdmVyeSUyMGRyaXZlciUyMGhhcHB5JTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY2NzkwMzk5fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Delivery Driver Profile",
+        "usage": "Driver profile page or list placeholder"
+      },
+      "empty_state": {
+        "url": "https://images.unsplash.com/photo-1759826350352-c5b0b77729bd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHw0fHxsb2dpc3RpY3MlMjB3YXJlaG91c2UlMjBhYnN0cmFjdCUyMG1pbmltYWx8ZW58MHx8fHwxNzY2NzkwNDAwfDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Empty Container",
+        "usage": "Empty states for orders/shipments"
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px, size 20px"
+    }
+  },
+  "rtl_guidelines": {
+    "css_rules": [
+      "Use 'ms-' (margin-start) instead of 'ml-'",
+      "Use 'me-' (margin-end) instead of 'mr-'",
+      "Use 'ps-' (padding-start) instead of 'pl-'",
+      "Use 'pe-' (padding-end) instead of 'pr-'",
+      "Ensure 'dir=rtl' is set on the html or body tag",
+      "Text alignment: 'text-right' is default for RTL"
+    ]
+  },
+  "universal_guidelines": [
+    "Do not use gradients for text.",
+    "Always use 'Tajawal' for Arabic text.",
+    "Ensure high contrast for data tables.",
+    "Use 'sonner' for toast notifications.",
+    "All interactive elements must have 'data-testid'.",
+    "Avoid generic 'teal' (#1B93A4), use the specified Simsim Teal (#0D9488)."
+  ]
+}
